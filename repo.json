@@ -1,0 +1,49 @@
+{
+  "repo": "Lenovo-G-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Lenovo G",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo G (4 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "lenovo"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Lenovo/G/G40-80",
+      "slug": "lenovo-g40-80-efi",
+      "title_en": "Lenovo G40-80",
+      "folder": "Lenovo-G40-80",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/G/G480",
+      "slug": "lenovo-g480-efi",
+      "title_en": "Lenovo G480",
+      "folder": "Lenovo-G480",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/G/G50-70m",
+      "slug": "lenovo-g50-70m-efi",
+      "title_en": "Lenovo G50-70m",
+      "folder": "Lenovo-G50-70m",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/G/G50-80",
+      "slug": "lenovo-g50-80-efi",
+      "title_en": "Lenovo G50-80",
+      "folder": "Lenovo-G50-80",
+      "version": "1.0.8"
+    }
+  ]
+}

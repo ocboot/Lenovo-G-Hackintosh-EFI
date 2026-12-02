@@ -17,10 +17,10 @@
 
 ## Supported Models
 
-- **Lenovo G40-80** — [EFI Download](https://github.com/ocboot/Lenovo-G-Hackintosh-EFI/releases/download/latest/Lenovo-G40-80-EFI.7z) · [Details](https://ocboot.com/lenovo-g40-80-efi/)
-- **Lenovo G480** — [EFI Download](https://github.com/ocboot/Lenovo-G-Hackintosh-EFI/releases/download/latest/Lenovo-G480-EFI.7z) · [Details](https://ocboot.com/lenovo-g480-efi/)
-- **Lenovo G50-70m** — [EFI Download](https://github.com/ocboot/Lenovo-G-Hackintosh-EFI/releases/download/latest/Lenovo-G50-70m-EFI.7z) · [Details](https://ocboot.com/lenovo-g50-70m-efi/)
-- **Lenovo G50-80** — [EFI Download](https://github.com/ocboot/Lenovo-G-Hackintosh-EFI/releases/download/latest/Lenovo-G50-80-EFI.7z) · [Details](https://ocboot.com/lenovo-g50-80-efi/)
+- **Lenovo G40-80** — [EFI Download](https://github.com/ocboot/Lenovo-G-Hackintosh-EFI/releases/download/latest/Lenovo-G40-80-EFI.7z) · [Details](https://ocboot.com/lenovo-g40-80-hackintosh-efi/)
+- **Lenovo G480** — [EFI Download](https://github.com/ocboot/Lenovo-G-Hackintosh-EFI/releases/download/latest/Lenovo-G480-EFI.7z) · [Details](https://ocboot.com/lenovo-g480-hackintosh-efi/)
+- **Lenovo G50-70m** — [EFI Download](https://github.com/ocboot/Lenovo-G-Hackintosh-EFI/releases/download/latest/Lenovo-G50-70m-EFI.7z) · [Details](https://ocboot.com/lenovo-g50-70m-hackintosh-efi/)
+- **Lenovo G50-80** — [EFI Download](https://github.com/ocboot/Lenovo-G-Hackintosh-EFI/releases/download/latest/Lenovo-G50-80-EFI.7z) · [Details](https://ocboot.com/lenovo-g50-80-hackintosh-efi/)
 
 ## Installation Guide
 
